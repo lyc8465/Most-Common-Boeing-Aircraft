@@ -1,0 +1,282 @@
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/Inter-VariableFont.ttf") format("truetype");
+}
+
+body{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "header"
+        "main"
+        "footer";
+    font-family: "Inter", sans-serif;
+    max-width: 100%;
+    height: auto;
+}
+
+header{
+    grid-area: header;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #0033A1;
+    padding: 0 5px;
+}
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    gap: 20px;
+    font-weight: bold;
+}
+
+main{
+    grid-area: main;
+}
+
+.homePageMain{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "title"
+        "websiteDescription"
+        "aboutBoeing"
+        "aircraftList"
+}
+
+.subPageMain{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "title"
+        "leftAside"
+        "content"
+        "rightAside";
+}
+
+.subPageTitle{
+    grid-area: title;
+    text-align: center;
+}
+
+.leftAside{
+    grid-area: leftAside;
+    background-color: rgb(222, 222, 222);
+}
+
+.subPageContent{
+    grid-area: content;
+    padding: 0 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.anchorLinks{
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    justify-content: space-evenly;
+    background-color: #0033A0;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+.rightAside{
+    grid-area: rightAside;
+    background-color: rgb(222, 222, 222);
+}
+
+
+#homeTitle{
+    grid-area: title;
+    text-align: center;
+}
+
+#websiteDescription{
+    grid-area: websiteDescription;
+    text-align: center;
+}
+
+#aboutBoeing{
+    grid-area: aboutBoeing;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "aboutBoeingTitle"
+        "BoeingLogo"
+        "aboutBoeingDescription";
+    background-color: rgb(222, 222, 222);
+    padding: 20px;
+}
+
+#aboutBoeingTitle{
+    grid-area: aboutBoeingTitle;
+    text-align: center;
+}
+
+#BoeingLogo{
+    grid-area: BoeingLogo;
+    justify-self: center;
+}
+
+#aboutBoeingDescription{
+    grid-area: aboutBoeingDescription;
+}
+
+.aircraftList{
+    grid-area: aircraftList;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "aircraft1"
+        "aircraft2"
+        "aircraft3";
+    padding: 20px;
+}
+
+.aircraft1{
+    grid-area: aircraft1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    padding: 10px 5px;
+    gap: 10px;
+}
+
+.aircraft2{
+    grid-area: aircraft2;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    padding: 10px 5px;
+    gap: 10px;
+    background-color: rgb(222, 222, 222);
+}
+
+.aircraft3{
+    grid-area: aircraft3;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    padding: 10px 5px;
+    gap: 10px;
+}
+
+.imageButtons{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 5px;
+}
+
+@media screen and (min-width: 768px){
+    #aboutBoeing{
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "aboutBoeingTitle aboutBoeingTitle"
+            "BoeingLogo aboutBoeingDescription";
+    }
+
+    .aircraftList{
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-areas:
+            "aircraft1 aircraft2 aircraft3";
+    }
+
+    .aircraft1, .aircraft2, .aircraft3{
+        padding: 5px;
+    }
+
+    .subPageMain{
+        grid-template-columns: 1fr 2fr 1fr;
+        grid-template-areas:
+            "title title title"
+            "leftAside content rightAside"
+    }
+
+    footer{
+        background-color: rgb(222, 222, 222);
+    }
+}
+
+
+h1{
+    font-size: 4rem;
+    color: #012062;
+}
+
+h2{
+    font-size: 1.5rem;
+    text-align: center;
+    color: #0033A0;
+}
+
+header h2{
+    color: white;
+}
+
+p{
+    font-size: 1rem;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+video{
+    max-width: 100%;
+    height: auto;
+}
+
+.bigLink{
+    font-size: 2rem;
+    font-weight: bold;
+    color: inherit;
+    text-decoration: none;
+}
+
+footer{
+    grid-area: footer;
+    text-align: center;
+}
+
+ul a:link{
+    color: white;
+    font-weight: bold;
+}
+
+ul a:visited{
+    color: pink;
+}
+
+ul a:hover{
+    color: yellow;
+}
+
+a:link{
+    color: blue;
+}
+
+a:visited{
+    color: purple;
+}
+
+a:hover{
+    color: #020e96;
+}
+
+a:active{
+    color: red;
+}
+
+
